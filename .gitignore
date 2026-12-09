@@ -1,0 +1,26 @@
+﻿# ===== Keil =====
+code/Objects/
+code/Listings/
+code/DebugConfig/
+*.uvguix.*
+*.pack
+*.axf
+*.hex
+*.bin
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.lst
+*.map
+*.htm
+*.sct
+*.iex
+*.build_log.htm
+JLinkLog.txt
+
+# ===== OS =====
+Thumbs.db
+desktop.ini
+.DS_Store
